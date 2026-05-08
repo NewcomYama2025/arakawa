@@ -1,0 +1,33 @@
+ <Application>
+ 
+<Header>
+
+  <Version val="14090.00"/>
+
+  <WithIsn val="Y"/>
+
+  <Exe comp="-1"/>
+
+  <LastIsn val="8"/>
+
+  <LastIsnFolder val="1"/>
+
+  <Folders>
+    <Folder id="1">
+      <Name val="打刻"/>
+    </Folder>
+  </Folders>
+
+</Header>
+
+<DataRepositoryProperties/>
+ <DataSourceRepository>
+  <DataObjects>
+ 
+<DataObject PhysicalName="D打刻データ" Resident="N" UniqueISNConvState="12" data_source="arcsw" id="2" name="D打刻データ" offset="315" length="16757"/> 
+<DataObject PhysicalName="L勤怠取込ログ" Resident="N" UniqueISNConvState="12" data_source="arcsw" id="3" name="L勤怠取込ログ" offset="17073" length="6305"/> 
+<DataObject PhysicalName="L打刻ログ" Resident="N" UniqueISNConvState="12" data_source="arcsw" id="8" name="L打刻ログ" offset="23379" length="10696"/> 
+<DataObject FolderIsn="1" PhysicalName="WJUSIN.WRK" Resident="N" UniqueISNConvState="12" data_source="Memory" id="4" name="[W]受信ﾜｰｸ" offset="34076" length="11203"/> 
+<DataObject FolderIsn="1" PhysicalName="SYSCONT2_DAT" Resident="N" UniqueISNConvState="12" data_source="Memory" id="6" name="S.管理ｼｽﾃﾑ制御" offset="45280" length="7140"/>  </DataObjects>
+ </DataSourceRepository>
+ <LastModified val="3113908866644835"/>  </Application>
